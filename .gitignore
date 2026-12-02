@@ -1,0 +1,15 @@
+# Compiled files
+*.o
+study_tracker
+run_tests
+*.dSYM/
+
+# Personal data (your real assignments) and demo/test copies
+tracker_data.txt
+demo_data.txt
+*.tmp
+
+# Editor / OS files
+.DS_Store
+.vscode/
+.idea/
