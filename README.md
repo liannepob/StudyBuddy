@@ -163,3 +163,4 @@ Two people, one repo. Each class is its own `.h`/`.cpp` pair, so the work splits
 - **Person B:** `Course`, `Tracker`, `main.cpp`, `tests.cpp`
 
 Workflow: create a branch per feature (`git switch -c feature/exam-reminders`) and make small commits. Run `make test` before opening a pull request, and have your teammate review it before merging into `main`. Treat the `.h` files as the contract between the two halves, and tell your teammate before you change one.
+
